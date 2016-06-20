@@ -10,9 +10,9 @@
     * resumable part written to but untested
 * [x] twitter and facebook need gui to enter post text
 * [ ] MAYBE, if gfycat ticket for anon delete url is ready, then implement this
-* [ ] fix up webm to mp4 conversion when it has sound
 
 ## 1.1
+* [ ] fix up webm to mp4 conversion when it has sound
 * [ ] select porition of screen for recording
 * [ ] see if can get that webrtc thing for "window" working more reliabliy, in 1.0 at least on my computer lots of windows just immeidately return `ondataavailable`
 
