@@ -17,9 +17,15 @@
 * [ ] see if can get that webrtc thing for "window" working more reliabliy, in 1.0 at least on my computer lots of windows just immeidately return `ondataavailable`
 
 ## 1.2
-* ...
+* webcam support
 
 ## 1.3
+* ...
+
+## 1.4
 * [ ] remember oauth
 * [ ] write up the handler for resumable on interrupted upload for twitter and facebook
 * [ ] intterrupt upload to test resuming for twitter, facebook, youtube
+
+## 1.5
+* [ ] system sound support
