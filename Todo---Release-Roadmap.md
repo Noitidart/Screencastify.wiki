@@ -1,14 +1,14 @@
 ## 1.0
-* [*] remember options/params configuration on recording/new
+* [x] remember options/params configuration on recording/new
 * [ ] after each xhr run it through the respective serviceid xhr validator with aActionFinalizer and resumeCallback, if its a bad error code then it will do what it takes to get to resumeCallback, if all fails it aActionFinalizer with error
 * [ ] upload
   * [ ] gfycat anonymous alert body updates
   * [ ] gfycat
-  * [*] twitter
-  * [*] facebook
-  * [*] youtube
+  * [x] twitter
+  * [x] facebook
+  * [x] youtube
     * resumable part written to but untested
-* [*] twitter and facebook need gui to enter post text
+* [x] twitter and facebook need gui to enter post text
 * [ ] MAYBE, if gfycat ticket for anon delete url is ready, then implement this
 
 ## 1.1
