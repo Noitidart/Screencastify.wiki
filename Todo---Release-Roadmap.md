@@ -10,6 +10,7 @@
     * resumable part written to but untested
 * [x] twitter and facebook need gui to enter post text
 * [ ] MAYBE, if gfycat ticket for anon delete url is ready, then implement this
+* [ ] fix up webm to mp4 conversion when it has sound
 
 ## 1.1
 * [ ] select porition of screen for recording
